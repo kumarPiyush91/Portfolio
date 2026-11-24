@@ -32,7 +32,7 @@ const contentData = {
       </div>
       <div class="about-right">
         <p>
-        I am Piyush Kumar, a self-taught software engineer and author with over 5 years of experience in software development. I have authored 10 books that have been published globally.
+        I am Piyush Kumar, a self-taught software engineer and author with over 5 years of experience in software development. I have authored 9 books that have been published globally.
 
         I am passionate about coding, writing, and sharing knowledge. I actively contribute to open-source platforms and enjoy simplifying complex ideas into concepts that are easy to understand.
         
